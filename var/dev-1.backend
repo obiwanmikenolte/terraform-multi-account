@@ -1,0 +1,7 @@
+assume_role = {
+  role_arn = "arn:aws:iam::764062434360:role/764062434360_terraform"
+}
+bucket      = "terraform-states-764062434360-us-west-1-an"
+key         = "states/dev-1"
+profile     = "764062434360_terraform"
+region      = "us-west-1"
