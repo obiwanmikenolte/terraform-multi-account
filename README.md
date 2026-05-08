@@ -10,7 +10,7 @@ This example will create an SSM parameter in the "dev-1" environment. In practic
 * Valid AWS credentials in the current session, e.g. by exporting an AWS_PROFILE that corresponds to one in ~/.aws/credentials
 
 ### Init, Plan, and Apply
-`export AWS_PROFILE=my_profile`
-`app_env='dev-1'; terraform init -backend-config="var/${app_env}.backend"`
-`app_env='dev-1'; terraform plan -var-file="var/${app_env}.tfvars"`
+`export AWS_PROFILE=my_profile` \
+`app_env='dev-1'; terraform init -backend-config="var/${app_env}.backend"` \
+`app_env='dev-1'; terraform plan -var-file="var/${app_env}.tfvars"` \
 `app_env='dev-1'; terraform apply -var-file="var/${app_env}.tfvars"`
