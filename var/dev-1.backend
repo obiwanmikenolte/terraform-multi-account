@@ -3,5 +3,4 @@ assume_role = {
 }
 bucket      = "terraform-states-764062434360-us-west-1-an"
 key         = "states/dev-1"
-profile     = "764062434360_terraform"
 region      = "us-west-1"
